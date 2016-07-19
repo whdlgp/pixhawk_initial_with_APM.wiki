@@ -14,3 +14,5 @@ whdlgp@gmail.com
 
 -[[git에서 소스 받기]]  
 -[[makefile을 이용하여 make 해보기]]
+~~(만약 여기까지 완료했다면 자축해도 된다.)~~
+-[[eclipse를 이용하여 IDE 환경 구축하기]]
