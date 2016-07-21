@@ -40,7 +40,7 @@ pip를 이용하여 MAVProxy를 설치한다.
 pip install MAVProxy
 ```
 
-간혹 다음 PATH를 추가로 적용해줘야 하는 경우가 있다. 홈 디렉토리에 있는 .bashrc(zsh사용자는 ./zshrc)에 다음과 같은 PATH를 추가해 주자.
+간혹 다음 PATH를 추가로 적용해줘야 하는 경우가 있다. 홈 디렉토리에 있는 .bashrc(zsh사용자는 .zshrc)에 다음과 같은 PATH를 추가해 주자.
 
 ```
 export PATH=$PATH:$HOME/.local/bin
