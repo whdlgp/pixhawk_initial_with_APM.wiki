@@ -28,4 +28,49 @@ Pixhawk 에서는 2가지 방법으로 NSH에 접근이 가능한데, 다음과 
 2번 방법의 경우 별도의 장비는 필요없고 USB만 있으면 간단하게 이용해볼 수 있다. MAVLink 프로토콜을 이용하기 때문에 해당 프로토콜을 이용하는 GCS가 있어야 하며, 물론 MAVProxy로도 이용이 가능하다.  
 연결 후에는 기존 쉘 쓰는 감각으로 사용하면 된다.  
 
-(추가 작성 필요)
+## MAVProxy에서 NSH 쓰기
+
+일단 MAVProxy를 실행시킨다. 터미널 이외에 콘솔이나 맵을 같이 띄워서 미관상 멋지게 해보자.
+```
+mavproxy.py --speech --console --map --quadcopter
+```
+
+![](http://i.imgur.com/wRGJnRs.png)
+
+이미지를 보니 speech 옵션이 잘 동작하지 않았는데, 추가로 설치해야 하는 프로그램이 있는 모양이다. (speechd였나,,,)
+
+그 후 mavproxy 터미널 내에서 nsh 모듈을 불러온다.
+
+```
+module load nsh
+```
+
+불러온 모듈을 시작한다.
+```
+nsh start
+``` 
+간단히 엔터를 쳐 확인하면 NSH가 시작됬음을 알 수 있을 것이다.
+
+![](http://i.imgur.com/jQcc82p.png)
+
+이후 간단히 명령어를 태스트 해볼 수 있다.
+일단 무슨 명령어가 있는지 알아야 하기 때문에, 간단히 help를 입력하여 명령어를 확인해본다.
+
+![](http://i.imgur.com/RgIHC3h.png)
+
+ps 명령어를 입력하여 현재 돌아가고 있는 프로세스들을 확인할 수 있다.
+
+![](http://i.imgur.com/AhJHnVe.png)
+
+cd와 ls 와 같은 디렉토리 관련 명령어도 한번 태스트 해 보았다.
+
+![](http://i.imgur.com/LFnqGzV.png)
+
+nsh를 종료하고 싶다면 간단히 '.'를 치면 된다.
+
+![](http://i.imgur.com/tRQ11LB.png)
+
+파일시스템을 사용하는 감각으로 사용이 가능했다.
+좀더 자세한 명령어 시트를 알고 싶다면 다음 사이트를 참조하는 것을 추천한다.
+
+[NuttShell 문서](http://nuttx.org/Documentation/NuttShell.html#commands)
