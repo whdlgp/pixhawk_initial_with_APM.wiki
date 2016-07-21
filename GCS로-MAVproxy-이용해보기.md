@@ -88,11 +88,14 @@ mavproxy.py --speech --console --map --quadcopter
 ```
 
 --speech는 택스트를 읽어주는 tts 같은 녀석인것 같은데, 필자는 사용해 본적은 없다.  
+
 --console은 gui로 MAVLink응답을 콘솔창으로 띄워주는 기능인데, 다음 이미지를 보면 대충 뭔소린지 알 것이다.  
 ~~(요즘 사람들은 그냥 아이콘이 안나오면 CUI,,,)~~  
-(이미지 추가 필요)  
+![](http://i.imgur.com/CgecgJN.png)  
+
 --map은 말 그대로 지도를 띄워준다.  
-(이미지 추가 필요)  
+![](http://i.imgur.com/0tNV7rJ.png)  
+
 --quadcopter 그냥 quad 형태를 쓰겠다는 옵션이다. 다른 tricopter 같은게 있는지 찾아봤는데, 딱히 없는 것 같다.
 
 일단 여기까지 별 탈 없이 잘 실행이 되었다면 기본적인 태스트는 끝난 샘이다.
