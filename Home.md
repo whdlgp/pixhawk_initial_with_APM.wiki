@@ -18,3 +18,4 @@ whdlgp@gmail.com
 -[[eclipse를 이용하여 IDE 환경 구축하기]]  
 -[[GCS로 MAVproxy 이용해보기]]  
 -[[MAVproxy로 NSH 이용해보기]]
+-[[USB to FTDI 케이블로 NSH 이용해보기]]
